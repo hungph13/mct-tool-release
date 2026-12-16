@@ -1,0 +1,40 @@
+{
+    "id":  "goi-moi",
+    "ten":  "Gói mới",
+    "loi":  "Full quyền",
+    "mo":  [
+               "skill.auto",
+               "skill.cq",
+               "skill.boss",
+               "pk.auto",
+               "pk.nhay",
+               "pk.han",
+               "pb.thienquan",
+               "pb.doanhtrai",
+               "pb.lientram",
+               "pb.vanthu",
+               "pb.kn",
+               "pb.mecung",
+               "pb.mclt",
+               "pb.phutu",
+               "pb.tkc",
+               "tk",
+               "et",
+               "nv.ngay",
+               "nv.tuan",
+               "ti",
+               "gh.mua",
+               "gh.ban",
+               "chuoi",
+               "cc.an",
+               "cc.chan",
+               "cc.zoom",
+               "cc.mo",
+               "cc.qua"
+           ],
+    "khoa":  [
+
+             ],
+    "moiKhoa":  true,
+    "sua":  "2026-12-16 12:44"
+}
