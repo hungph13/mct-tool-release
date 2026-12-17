@@ -1,6 +1,6 @@
 {
     "id":  "full-quyen",
-    "ten":  "Khóa Gian Hàng",
+    "ten":  "Khóa Tiệc cưới",
     "loi":  "",
     "mo":  [
                "skill.auto",
@@ -22,7 +22,8 @@
                "et",
                "nv.ngay",
                "nv.tuan",
-               "ti",
+               "gh.mua",
+               "gh.ban",
                "chuoi",
                "cc.an",
                "cc.chan",
@@ -32,9 +33,8 @@
                "cc.qua"
            ],
     "khoa":  [
-                 "gh.mua",
-                 "gh.ban"
+                 "ti"
              ],
     "moiKhoa":  true,
-    "sua":  "2026-12-17 10:08"
+    "sua":  "2026-12-17 21:06"
 }
