@@ -1,6 +1,6 @@
 {
     "id":  "full-quyen",
-    "ten":  "Khóa Tiệc cưới",
+    "ten":  "Khóa Tiệc cưới (đang test lại)",
     "loi":  "",
     "mo":  [
                "skill.auto",
@@ -36,5 +36,5 @@
                  "ti"
              ],
     "moiKhoa":  true,
-    "sua":  "2026-12-17 21:06"
+    "sua":  "2026-12-17 21:07"
 }
